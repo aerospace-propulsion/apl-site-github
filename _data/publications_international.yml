@@ -10,6 +10,11 @@
   year: 2027
   url: https://doi.org/10.1016/j.fuel.2026.141205
   image: /assets/img/uploads/2026/10/27-1.jpg
+- title: 'Multigroup Radiation Hydrodynamic Simulations of Hot Spot in X-Pinch Experiments'
+  authors_journal: 'S Lee, YJ Oh, DK Kim, BJ Lee, Physics of Plasmas (2026) 33:122701'
+  year: 2026
+  url: https://doi.org/10.1063/5.0357168
+  image: /assets/img/uploads/2026/12/26-14.png
 # [게재 확인 전까지 숨김]
 # - title: 'Viscoelastic droplet impact on surfaces with sharp wettability contrast: Coupled influence of relaxation time and surface tension'
 #   authors_journal: 'M Mousavi, P Tayerani, S Stephens, C Ruskowski, BJ Lee, Experimental and Computational Multiphase Flow (2026) Available Online.'
