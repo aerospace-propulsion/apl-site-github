@@ -1,5 +1,8 @@
 # 연구 과제 목록. current(진행 중) / past(종료) 로 나뉘며, 각 항목은 name(과제명), sponsor(지원기관), period(기간).
 current:
+  - name: 국내 재사용발사체 기술 생태계 교류 활성화 방안 연구
+    sponsor: 우주항공청
+    period: 2026.09.-2028.12.
   - name: 우주 소형 무인제조 플랫폼 실증
     sponsor: 우주항공청
     period: 2026.04.-2030.12.
